@@ -1,3 +1,10 @@
+12/16:
+  - My new Wifi 7 PCIe wireless adapter seems slower under Debian than Arch
+    - Realtek RTL8922AE 802.11be PCIe Wireless Network Adapter
+    - Debian:
+      - kernel 6.12.121+deb13-amd64
+      - driver: rtw89_8922ae
+
 10/25:
   - Updated Debian and now the sound isn't working
   - $ sudo fuser -v /dev/snd/*
