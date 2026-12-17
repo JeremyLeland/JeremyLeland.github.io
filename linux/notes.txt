@@ -4,6 +4,8 @@
     - Debian:
       - kernel 6.12.121+deb13-amd64
       - driver: rtw89_8922ae
+      - Freq: 2.422 GHz (Channel 3)
+      - Connection: 117 MBit/s
 
 10/25:
   - Updated Debian and now the sound isn't working
