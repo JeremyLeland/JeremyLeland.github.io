@@ -6,6 +6,11 @@
       - driver: rtw89_8922ae
       - Freq: 2.422 GHz (Channel 3)
       - Connection: 117 MBit/s
+    - Arch:
+      - kernel: 7.3.8-arch1-1
+      - driver: rtw89_8922ae
+      - Freq: 5.22 GHz (Channel 44)
+      - Connection: 700+ MBit/s
 
 10/25:
   - Updated Debian and now the sound isn't working

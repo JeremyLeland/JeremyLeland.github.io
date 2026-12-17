@@ -1,3 +1,13 @@
+11/21:
+  - Google Speed test
+    - USB w/Wifi 6 router: 
+      - Google: 172 down, 214.3 up
+      - yt-dlp: 17 MiB/s
+    - PCIe Wifi 7 w/Wifi 6 router
+      - Google: 334 down, 236 up
+      - yt-dlp: 44 MiB/s
+
+
 9/29:
   - Starting general notes for life here
 
